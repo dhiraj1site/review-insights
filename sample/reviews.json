@@ -1,0 +1,13 @@
+{
+  "business": "Maple Coffee",
+  "reviews": [
+    { "rating": 5, "text": "Best flat white in the east end. The staff remembered my order on my second visit." },
+    { "rating": 4, "text": "Great coffee, friendly staff. It gets crowded on weekends and seating is tight." },
+    { "rating": 2, "text": "Waited twenty-five minutes for two lattes on a Saturday. Coffee was fine but not worth that wait." },
+    { "rating": 5, "text": "Lovely staff and the almond croissant is excellent." },
+    { "rating": 3, "text": "Good espresso. Prices went up again, $7 for a latte is a lot." },
+    { "rating": 1, "text": "Line out the door and only one person working the bar. Left after fifteen minutes." },
+    { "rating": 4, "text": "Pastries sell out by ten but what I had was great. A bit pricey." },
+    { "rating": 5, "text": "Friendly, quick on a weekday morning, and the coffee is consistently good." }
+  ]
+}
