@@ -12,21 +12,26 @@ curl -X POST localhost:8080/api/summaries \
   -d @sample/reviews.json
 ```
 
-Response shape:
+Response for the sample file:
 
 ```json
 {
   "reviewCount": 8,
   "averageRating": 3.6,
   "sentiment": "MIXED",
-  "summary": "...",
+  "summary": "Customers consistently praise the coffee quality and friendly staff. The main complaints are long waits and crowding on weekends, with some reviewers noting understaffing, and several feel prices are high.",
   "themes": [
-    { "name": "...", "sentiment": "NEGATIVE", "mentions": 3, "quote": "..." }
+    { "name": "Coffee quality", "sentiment": "POSITIVE", "mentions": 5, "quote": "Best flat white in the east end." },
+    { "name": "Friendly staff", "sentiment": "POSITIVE", "mentions": 4, "quote": "Lovely staff" },
+    { "name": "Wait times and staffing", "sentiment": "NEGATIVE", "mentions": 3, "quote": "only one person working the bar" },
+    { "name": "Weekend crowding and seating", "sentiment": "NEGATIVE", "mentions": 3, "quote": "It gets crowded on weekends and seating is tight." },
+    { "name": "Pastries", "sentiment": "MIXED", "mentions": 2, "quote": "the almond croissant is excellent" },
+    { "name": "Prices", "sentiment": "NEGATIVE", "mentions": 2, "quote": "$7 for a latte is a lot" }
   ]
 }
 ```
 
-`reviewCount` and `averageRating` above are the real values for the sample file, since they are computed from the request. The other fields come from the model.
+The counts and the average are computed from the request. The wording comes from the model, so it varies between runs.
 
 ## Run it
 
